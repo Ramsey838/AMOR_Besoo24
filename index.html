@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para Ti 🌻</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/girasol.png" type="image/x-icon">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="ambient-bg"></div>
+<div class="grain"></div>
+
+<!-- 🌻 BIENVENIDA -->
+<section id="welcome" class="center">
+  <canvas id="sunflower"></canvas>
+
+  <h1 class="title">Te estuve esperando…</h1>
+  <p class="subtitle">No es una página. Es un lugar donde todo se siente.</p>
+
+  <button class="enter-btn" onclick="entrar()">Vamos 💛</button>
+
+  <!-- TEXTO FLOTANTE -->
+  <div class="floating-text">
+    <span>Te extraño</span>
+    <span>Eres hogar</span>
+    <span>Todo aquí eres tú</span>
+  </div>
+</section>
+
+<!-- 🌿 CONTENIDO -->
+<div id="content" class="hidden">
+
+  <!-- INTRO -->
+  <section class="intro">
+    <h2>Antes de seguir…</h2>
+    <p>
+      Esta página no se navega rápido.<br>
+      Se recorre con calma.<br>
+      Como cuando pienso en ti.
+    </p>
+  </section>
+
+  <section class="divider">🌻</section>
+
+  <!-- 🎧 MUSICA -->
+  <section class="music">
+    <h2>Esto suena a ti</h2>
+    <p class="soft-text">
+      Hay canciones que no se escuchan…  
+      se sienten.
+    </p>
+
+    <iframe
+      src="https://open.spotify.com/embed/track/3k3NWokhRRkEPhCzPmV8TW"
+      width="100%" height="152"
+      allow="autoplay; encrypted-media;">
+    </iframe>
+  </section>
+
+  <section class="divider">✨</section>
+
+  <!-- 💛 FRASES GRANDES -->
+  <section class="quotes">
+    <div class="quote">“Eres lo mejor de mi vida.”</div>
+    <div class="quote">“Te pienso incluso cuando no quiero.”</div>
+    <div class="quote">“Aquí sigo… contigo.”</div>
+  </section>
+
+  <section class="divider">📷</section>
+
+  <!-- 🖼️ RECUERDOS -->
+  <section class="feelings">
+    <h2>Cuando paso por aquí…</h2>
+    <p class="soft-text">aparecen recuerdos.</p>
+
+    <div class="feelings-grid">
+      <div class="feeling" data-img="img/nosotros1.jfif">Te extraño</div>
+      <div class="feeling" data-img="img/nosotros2.jfif">Eres mi lugar seguro</div>
+      <div class="feeling" data-img="img/nosotros3.jfif">Te amo</div>
+    </div>
+
+    <div class="preview">
+      <img id="previewImg" alt="">
+    </div>
+  </section>
+
+  <section class="divider">📸</section>
+
+  <!-- 📸 CAMARA -->
+  <section class="camera">
+    <h2>Sonríe…</h2>
+    <p class="soft-text">
+      No para la foto.<br>
+      Para este momento.
+    </p>
+
+    <video id="video" autoplay playsinline muted></video>
+
+    <div class="camera-actions">
+      <button onclick="startCamera()">Activar cámara</button>
+      <button onclick="takePhoto()">Guardar este instante</button>
+    </div>
+
+    <canvas id="canvas"></canvas>
+    <p id="photoMsg"></p>
+  </section>
+
+  <section class="divider">🌙</section>
+
+  <!-- 🌙 FINAL -->
+  <section class="end">
+    <h2>Si llegaste hasta aquí…</h2>
+    <p>
+      no fue por curiosidad.<br>
+      Fue porque aún significamos algo.
+    </p>
+    <p class="final-heart">💛</p>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+<script src="camera.js"></script>
+</body>
+</html>
